@@ -1,0 +1,2 @@
+# surat-alnazeaat
+معاني المفردات 
